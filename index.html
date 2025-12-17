@@ -13,6 +13,33 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '851829830971454');
+        fbq('track', 'PageView');
+        fbq('track', 'ViewContent', {
+            content_name: 'Gel de Aplicação - Receita Secreta',
+            content_category: 'Produto Digital',
+            value: 19.00,
+            currency: 'BRL'
+        });
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=851829830971454&ev=PageView&noscript=1" />
+    </noscript>
+    <!-- End Meta Pixel Code -->
+
     <style>
         * {
             margin: 0;
@@ -367,7 +394,7 @@
 
         <!-- Quick Buy Button (abaixo da imagem) -->
         <div class="quick-buy">
-            <a href="#" class="cta-button" id="cta-quick">
+            <a href="#" class="cta-button" id="cta-quick" onclick="fbq('track', 'InitiateCheckout');">
                 🔓 Comprar Agora - R$ 19,00
             </a>
         </div>
@@ -412,7 +439,7 @@
             </div>
 
             <!-- CTA Button -->
-            <a href="#" id="cta-button" class="cta-button">
+            <a href="#" id="cta-button" class="cta-button" onclick="fbq('track', 'InitiateCheckout');">
                 🔓 Quero a Receita Secreta!
                 <span class="cta-sub">Pagamento 100% Seguro</span>
             </a>

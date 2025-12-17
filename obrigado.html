@@ -12,6 +12,33 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '851829830971454');
+        fbq('track', 'PageView');
+        fbq('track', 'Purchase', {
+            content_name: 'Gel de Aplicação - Receita Secreta',
+            content_category: 'Produto Digital',
+            value: 19.00,
+            currency: 'BRL'
+        });
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=851829830971454&ev=PageView&noscript=1" />
+    </noscript>
+    <!-- End Meta Pixel Code -->
+
     <style>
         * {
             margin: 0;
@@ -34,7 +61,6 @@
             min-height: 100vh;
         }
 
-        /* Success Header */
         .success-header {
             text-align: center;
             padding: 20px 0;
@@ -79,7 +105,6 @@
             font-size: 13px;
         }
 
-        /* Product Image */
         .product-image {
             background: #fff;
             border-radius: 16px;
@@ -106,7 +131,6 @@
             margin-top: 5px;
         }
 
-        /* Recipe Card */
         .recipe-card {
             background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
             border: 1px solid rgba(255, 255, 255, 0.15);
@@ -147,7 +171,6 @@
             font-weight: 600;
         }
 
-        /* Section Title */
         .section-title {
             font-size: 13px;
             font-weight: 700;
@@ -158,7 +181,6 @@
             gap: 8px;
         }
 
-        /* Ingredients */
         .ingredients {
             margin-bottom: 20px;
         }
@@ -190,7 +212,6 @@
             font-size: 13px;
         }
 
-        /* Application Type Tabs */
         .app-tabs {
             display: flex;
             gap: 10px;
@@ -226,7 +247,6 @@
             margin-bottom: 5px;
         }
 
-        /* Recipe Content */
         .recipe-content {
             display: none;
         }
@@ -235,7 +255,6 @@
             display: block;
         }
 
-        /* Warning Box */
         .warning-box {
             background: linear-gradient(135deg, rgba(255, 107, 53, 0.15), rgba(247, 147, 30, 0.1));
             border: 1px solid rgba(255, 107, 53, 0.3);
@@ -271,7 +290,6 @@
             color: #fff;
         }
 
-        /* Tips Box */
         .tips-box {
             background: linear-gradient(135deg, rgba(0, 212, 170, 0.1), rgba(0, 184, 148, 0.05));
             border: 1px solid rgba(0, 212, 170, 0.3);
@@ -319,7 +337,6 @@
             font-weight: bold;
         }
 
-        /* Footer */
         .footer {
             text-align: center;
             padding: 25px 0;
@@ -327,7 +344,6 @@
             color: #4a5568;
         }
 
-        /* Confetti Animation */
         .confetti {
             position: fixed;
             top: 0;
@@ -363,23 +379,19 @@
 
 <body>
     <div class="confetti" id="confetti"></div>
-
     <div class="container">
-        <!-- Success Header -->
         <div class="success-header">
             <div class="success-icon">✅</div>
             <h1 class="success-title">Acesso Liberado!</h1>
             <p class="success-subtitle">Parabéns! Aqui está o segredo dos aplicadores profissionais.</p>
         </div>
 
-        <!-- Product Image -->
         <div class="product-image">
             <img src="gel-condutor.png" alt="Gel Condutor RMC">
             <div class="product-name">Gel Condutor Clínico (RMC ou similar)</div>
             <div class="product-tip">Encontrado em lojas de materiais médicos ou Mercado Livre</div>
         </div>
 
-        <!-- Application Type Tabs -->
         <div class="app-tabs">
             <div class="app-tab active" onclick="showRecipe('insulfilm')">
                 <span class="tab-icon">🚗</span>
@@ -401,7 +413,6 @@
                         <div class="recipe-badge">⭐ Receita para 1 Litro</div>
                     </div>
                 </div>
-
                 <div class="ingredients">
                     <div class="section-title">📦 Ingredientes</div>
                     <div class="ingredient-item">
@@ -417,13 +428,12 @@
                         <div class="ingredient-name">Johnson's Baby (shampoo)</div>
                     </div>
                 </div>
-
                 <div class="section-title">📝 Modo de Preparo</div>
                 <p style="font-size: 13px; color: #a0aec0; line-height: 1.7;">
-                    Misture os <strong style="color: #fff;">500 ml de Gel Condutor</strong> com os <strong
-                        style="color: #fff;">500 ml de água mineral</strong> em um recipiente. Adicione os <strong
-                        style="color: #fff;">3 ml de Johnson's</strong> e misture bem até ficar homogêneo. Transfira
-                    para seu borrifador.
+                    Misture os <strong style="color: #fff;">500 ml de Gel Condutor</strong> com os
+                    <strong style="color: #fff;">500 ml de água mineral</strong> em um recipiente.
+                    Adicione os <strong style="color: #fff;">3 ml de Johnson's</strong> e misture
+                    bem até ficar homogêneo. Transfira para seu borrifador.
                 </p>
             </div>
         </div>
@@ -438,7 +448,6 @@
                         <div class="recipe-badge">⭐ Receita para 1 Litro</div>
                     </div>
                 </div>
-
                 <div class="ingredients">
                     <div class="section-title">📦 Ingredientes</div>
                     <div class="ingredient-item">
@@ -458,33 +467,31 @@
                         <div class="ingredient-name">Álcool Isopropílico</div>
                     </div>
                 </div>
-
                 <div class="section-title">📝 Modo de Preparo</div>
                 <p style="font-size: 13px; color: #a0aec0; line-height: 1.7;">
-                    Misture os <strong style="color: #fff;">500 ml de água</strong> com os <strong
-                        style="color: #fff;">500 ml de Gel Condutor</strong>. Adicione os <strong style="color: #fff;">3
-                        ml de Johnson's</strong> e os <strong style="color: #fff;">10 ml de Álcool
-                        Isopropílico</strong>. Misture bem e transfira para seu borrifador.
+                    Misture os <strong style="color: #fff;">500 ml de água</strong> com os
+                    <strong style="color: #fff;">500 ml de Gel Condutor</strong>. Adicione os
+                    <strong style="color: #fff;">3 ml de Johnson's</strong> e os
+                    <strong style="color: #fff;">10 ml de Álcool Isopropílico</strong>.
+                    Misture bem e transfira para seu borrifador.
                 </p>
             </div>
         </div>
 
-        <!-- Warning Box -->
         <div class="warning-box">
             <div class="warning-header">
                 <span class="warning-icon">⚠️</span>
                 <span class="warning-title">Importante!</span>
             </div>
             <div class="warning-text">
-                O gel <strong>não faz milagre!</strong> Ele ajuda a <strong>deslizar melhor a contaminação</strong> para
-                fora durante a aplicação, repelindo sujeiras e diminuindo ou até zerando marcas de contaminação.
+                O gel <strong>não faz milagre!</strong> Ele ajuda a <strong>deslizar melhor a contaminação</strong>
+                para fora durante a aplicação, repelindo sujeiras e diminuindo ou até zerando marcas de contaminação.
                 <br><br>
-                Porém, <strong>uma boa aplicação não abre mão de uma limpeza impecável!</strong> Siga o mesmo padrão da
-                aplicação tradicional: limpe muito bem o vidro antes de aplicar.
+                Porém, <strong>uma boa aplicação não abre mão de uma limpeza impecável!</strong>
+                Siga o mesmo padrão da aplicação tradicional: limpe muito bem o vidro antes de aplicar.
             </div>
         </div>
 
-        <!-- Tips Box -->
         <div class="tips-box">
             <div class="tips-header">
                 <span class="tips-icon">💡</span>
@@ -499,7 +506,6 @@
             </ul>
         </div>
 
-        <!-- Footer -->
         <div class="footer">
             <p>Obrigado por confiar no nosso conteúdo!</p>
             <p style="margin-top: 15px;">© 2024 - Todos os direitos reservados</p>
@@ -507,13 +513,9 @@
     </div>
 
     <script>
-        // Tab switching
         function showRecipe(type) {
-            // Remove active from all tabs
             document.querySelectorAll('.app-tab').forEach(tab => tab.classList.remove('active'));
             document.querySelectorAll('.recipe-content').forEach(content => content.classList.remove('active'));
-
-            // Add active to selected
             if (type === 'insulfilm') {
                 document.querySelectorAll('.app-tab')[0].classList.add('active');
                 document.getElementById('recipe-insulfilm').classList.add('active');
@@ -523,11 +525,9 @@
             }
         }
 
-        // Confetti animation on page load
         function createConfetti() {
             const confettiContainer = document.getElementById('confetti');
             const colors = ['#00d4aa', '#00b894', '#ff6b35', '#f7931e', '#3498db', '#9b59b6'];
-
             for (let i = 0; i < 50; i++) {
                 const piece = document.createElement('div');
                 piece.classList.add('confetti-piece');
@@ -539,12 +539,8 @@
                 piece.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
                 confettiContainer.appendChild(piece);
             }
-
-            setTimeout(() => {
-                confettiContainer.innerHTML = '';
-            }, 5000);
+            setTimeout(() => { confettiContainer.innerHTML = ''; }, 5000);
         }
-
         createConfetti();
     </script>
 </body>
