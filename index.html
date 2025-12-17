@@ -89,6 +89,14 @@
             background: linear-gradient(to top, #0a1628 0%, transparent 100%);
         }
 
+        /* Quick Buy Section */
+        .quick-buy {
+            padding: 0 20px;
+            margin-top: -30px;
+            position: relative;
+            z-index: 10;
+        }
+
         /* Content Section */
         .content {
             padding: 20px;
@@ -357,6 +365,13 @@
             <div class="hero-overlay"></div>
         </div>
 
+        <!-- Quick Buy Button (abaixo da imagem) -->
+        <div class="quick-buy">
+            <a href="#" class="cta-button" id="cta-quick">
+                🔓 Comprar Agora - R$ 19,00
+            </a>
+        </div>
+
         <!-- Content -->
         <div class="content">
             <h1 class="title">
@@ -423,6 +438,7 @@
         const PAYMENT_LINK = 'https://www.abacatepay.com/pay/bill_5drtMTjr4LrKPW1WMzUAdHYt';
 
         document.getElementById('cta-button').href = PAYMENT_LINK;
+        document.getElementById('cta-quick').href = PAYMENT_LINK;
     </script>
 </body>
 
