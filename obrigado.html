@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>✅ Acesso Liberado - Sua Receita Secreta</title>
+    <title>✅ Acesso Liberado - Receita do Gel de Aplicação</title>
     <meta name="robots" content="noindex, nofollow">
 
     <!-- Google Fonts -->
@@ -37,19 +37,19 @@
         /* Success Header */
         .success-header {
             text-align: center;
-            padding: 30px 0;
+            padding: 20px 0;
         }
 
         .success-icon {
-            width: 80px;
-            height: 80px;
+            width: 70px;
+            height: 70px;
             background: linear-gradient(135deg, #00d4aa, #00b894);
             border-radius: 50%;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 40px;
-            margin: 0 auto 20px;
+            font-size: 36px;
+            margin: 0 auto 15px;
             animation: bounceIn 0.6s ease;
         }
 
@@ -68,15 +68,42 @@
         }
 
         .success-title {
-            font-size: 24px;
+            font-size: 22px;
             font-weight: 800;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
             color: #00d4aa;
         }
 
         .success-subtitle {
             color: #a0aec0;
+            font-size: 13px;
+        }
+
+        /* Product Image */
+        .product-image {
+            background: #fff;
+            border-radius: 16px;
+            padding: 15px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .product-image img {
+            max-width: 200px;
+            height: auto;
+        }
+
+        .product-name {
+            color: #0a1628;
+            font-weight: 700;
             font-size: 14px;
+            margin-top: 10px;
+        }
+
+        .product-tip {
+            color: #718096;
+            font-size: 11px;
+            margin-top: 5px;
         }
 
         /* Recipe Card */
@@ -84,48 +111,48 @@
             background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
             border: 1px solid rgba(255, 255, 255, 0.15);
             border-radius: 20px;
-            padding: 25px;
-            margin: 25px 0;
+            padding: 20px;
+            margin: 20px 0;
             backdrop-filter: blur(10px);
         }
 
         .recipe-header {
             display: flex;
             align-items: center;
-            gap: 15px;
-            margin-bottom: 20px;
-            padding-bottom: 20px;
+            gap: 12px;
+            margin-bottom: 18px;
+            padding-bottom: 15px;
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
         }
 
         .recipe-icon {
-            width: 50px;
-            height: 50px;
+            width: 45px;
+            height: 45px;
             background: linear-gradient(135deg, #3498db, #2980b9);
             border-radius: 12px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 24px;
+            font-size: 22px;
         }
 
         .recipe-title {
-            font-size: 18px;
+            font-size: 16px;
             font-weight: 700;
         }
 
         .recipe-badge {
-            font-size: 11px;
+            font-size: 10px;
             color: #00d4aa;
             font-weight: 600;
         }
 
         /* Section Title */
         .section-title {
-            font-size: 14px;
+            font-size: 13px;
             font-weight: 700;
             color: #00d4aa;
-            margin-bottom: 15px;
+            margin-bottom: 12px;
             display: flex;
             align-items: center;
             gap: 8px;
@@ -133,14 +160,14 @@
 
         /* Ingredients */
         .ingredients {
-            margin-bottom: 25px;
+            margin-bottom: 20px;
         }
 
         .ingredient-item {
             display: flex;
             align-items: center;
-            gap: 12px;
-            padding: 12px 0;
+            gap: 10px;
+            padding: 10px 0;
             border-bottom: 1px solid rgba(255, 255, 255, 0.06);
         }
 
@@ -149,85 +176,125 @@
         }
 
         .ingredient-qty {
-            min-width: 80px;
+            min-width: 70px;
             background: rgba(0, 212, 170, 0.15);
-            padding: 6px 12px;
+            padding: 5px 10px;
             border-radius: 8px;
-            font-size: 12px;
+            font-size: 11px;
             font-weight: 700;
             color: #00d4aa;
             text-align: center;
         }
 
         .ingredient-name {
-            font-size: 14px;
+            font-size: 13px;
         }
 
-        /* Steps */
-        .steps {
-            margin-bottom: 25px;
-        }
-
-        .step-item {
+        /* Application Type Tabs */
+        .app-tabs {
             display: flex;
-            gap: 15px;
+            gap: 10px;
             margin-bottom: 20px;
         }
 
-        .step-number {
-            width: 32px;
-            height: 32px;
-            background: linear-gradient(135deg, #00d4aa, #00b894);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 14px;
-            font-weight: 800;
-            color: #0a1628;
-            flex-shrink: 0;
-        }
-
-        .step-content {
+        .app-tab {
             flex: 1;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 12px;
+            font-weight: 700;
         }
 
-        .step-title {
-            font-size: 14px;
-            font-weight: 700;
+        .app-tab.active {
+            background: rgba(0, 212, 170, 0.15);
+            border-color: #00d4aa;
+            color: #00d4aa;
+        }
+
+        .app-tab:hover {
+            border-color: rgba(0, 212, 170, 0.5);
+        }
+
+        .tab-icon {
+            font-size: 20px;
+            display: block;
             margin-bottom: 5px;
         }
 
-        .step-desc {
-            font-size: 13px;
-            color: #a0aec0;
+        /* Recipe Content */
+        .recipe-content {
+            display: none;
+        }
+
+        .recipe-content.active {
+            display: block;
+        }
+
+        /* Warning Box */
+        .warning-box {
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.15), rgba(247, 147, 30, 0.1));
+            border: 1px solid rgba(255, 107, 53, 0.3);
+            border-radius: 14px;
+            padding: 16px;
+            margin-top: 20px;
+        }
+
+        .warning-header {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 12px;
+        }
+
+        .warning-icon {
+            font-size: 20px;
+        }
+
+        .warning-title {
+            font-size: 14px;
+            font-weight: 700;
+            color: #ff6b35;
+        }
+
+        .warning-text {
+            font-size: 12px;
+            color: #cbd5e0;
             line-height: 1.6;
+        }
+
+        .warning-text strong {
+            color: #fff;
         }
 
         /* Tips Box */
         .tips-box {
-            background: linear-gradient(135deg, rgba(255, 107, 53, 0.15), rgba(247, 147, 30, 0.1));
-            border: 1px solid rgba(255, 107, 53, 0.3);
-            border-radius: 16px;
-            padding: 20px;
-            margin-top: 20px;
+            background: linear-gradient(135deg, rgba(0, 212, 170, 0.1), rgba(0, 184, 148, 0.05));
+            border: 1px solid rgba(0, 212, 170, 0.3);
+            border-radius: 14px;
+            padding: 16px;
+            margin-top: 15px;
         }
 
         .tips-header {
             display: flex;
             align-items: center;
-            gap: 10px;
-            margin-bottom: 15px;
+            gap: 8px;
+            margin-bottom: 12px;
         }
 
         .tips-icon {
-            font-size: 24px;
+            font-size: 20px;
         }
 
         .tips-title {
-            font-size: 16px;
+            font-size: 14px;
             font-weight: 700;
-            color: #ff6b35;
+            color: #00d4aa;
         }
 
         .tips-list {
@@ -235,61 +302,29 @@
         }
 
         .tips-list li {
-            font-size: 13px;
+            font-size: 12px;
             color: #cbd5e0;
-            padding: 8px 0;
-            padding-left: 20px;
+            padding: 6px 0;
+            padding-left: 22px;
             position: relative;
             line-height: 1.5;
         }
 
         .tips-list li::before {
-            content: '💡';
+            content: '✓';
             position: absolute;
             left: 0;
-            top: 8px;
-            font-size: 12px;
-        }
-
-        /* Economy Box */
-        .economy-box {
-            background: linear-gradient(135deg, rgba(0, 212, 170, 0.2), rgba(0, 184, 148, 0.1));
-            border: 2px solid #00d4aa;
-            border-radius: 16px;
-            padding: 20px;
-            text-align: center;
-            margin: 25px 0;
-        }
-
-        .economy-title {
-            font-size: 14px;
-            color: #a0aec0;
-            margin-bottom: 10px;
-        }
-
-        .economy-value {
-            font-size: 32px;
-            font-weight: 900;
+            top: 6px;
             color: #00d4aa;
-        }
-
-        .economy-compare {
-            font-size: 12px;
-            color: #718096;
-            margin-top: 5px;
+            font-weight: bold;
         }
 
         /* Footer */
         .footer {
             text-align: center;
-            padding: 30px 0;
+            padding: 25px 0;
             font-size: 11px;
             color: #4a5568;
-        }
-
-        .footer a {
-            color: #00d4aa;
-            text-decoration: none;
         }
 
         /* Confetti Animation */
@@ -334,109 +369,160 @@
         <div class="success-header">
             <div class="success-icon">✅</div>
             <h1 class="success-title">Acesso Liberado!</h1>
-            <p class="success-subtitle">Parabéns! Você agora possui o segredo dos aplicadores.</p>
+            <p class="success-subtitle">Parabéns! Aqui está o segredo dos aplicadores profissionais.</p>
         </div>
 
-        <!-- Recipe Card -->
-        <div class="recipe-card">
-            <div class="recipe-header">
-                <div class="recipe-icon">🧪</div>
-                <div>
-                    <div class="recipe-title">Gel de Aplicação Profissional</div>
-                    <div class="recipe-badge">⭐ Receita Exclusiva</div>
-                </div>
-            </div>
+        <!-- Product Image -->
+        <div class="product-image">
+            <img src="gel-condutor.png" alt="Gel Condutor RMC">
+            <div class="product-name">Gel Condutor Clínico (RMC ou similar)</div>
+            <div class="product-tip">Encontrado em lojas de materiais médicos ou Mercado Livre</div>
+        </div>
 
-            <!-- Ingredients -->
-            <div class="ingredients">
-                <div class="section-title">
-                    📦 Ingredientes (para 1 litro)
-                </div>
-                <div class="ingredient-item">
-                    <div class="ingredient-qty">1 litro</div>
-                    <div class="ingredient-name">Água filtrada ou destilada</div>
-                </div>
-                <div class="ingredient-item">
-                    <div class="ingredient-qty">3-5 gotas</div>
-                    <div class="ingredient-name">Detergente neutro (Johnson's ou similar)</div>
-                </div>
-                <div class="ingredient-item">
-                    <div class="ingredient-qty">1 colher</div>
-                    <div class="ingredient-name">Baby Shampoo (opcional - para mais aderência)</div>
-                </div>
+        <!-- Application Type Tabs -->
+        <div class="app-tabs">
+            <div class="app-tab active" onclick="showRecipe('insulfilm')">
+                <span class="tab-icon">🚗</span>
+                Insulfilm
             </div>
-
-            <!-- Steps -->
-            <div class="steps">
-                <div class="section-title">
-                    📝 Modo de Preparo
-                </div>
-                <div class="step-item">
-                    <div class="step-number">1</div>
-                    <div class="step-content">
-                        <div class="step-title">Prepare a Água</div>
-                        <div class="step-desc">Use água filtrada ou destilada para evitar manchas e impurezas no
-                            resultado final. Água da torneira pode conter cloro e minerais.</div>
-                    </div>
-                </div>
-                <div class="step-item">
-                    <div class="step-number">2</div>
-                    <div class="step-content">
-                        <div class="step-title">Adicione o Detergente</div>
-                        <div class="step-desc">Coloque de 3 a 5 gotas de detergente neutro. Menos é mais! O excesso pode
-                            causar bolhas difíceis de remover.</div>
-                    </div>
-                </div>
-                <div class="step-item">
-                    <div class="step-number">3</div>
-                    <div class="step-content">
-                        <div class="step-title">Misture Suavemente</div>
-                        <div class="step-desc">Agite suavemente para misturar. Evite criar espuma excessiva. A solução
-                            deve ficar levemente turva.</div>
-                    </div>
-                </div>
-                <div class="step-item">
-                    <div class="step-number">4</div>
-                    <div class="step-content">
-                        <div class="step-title">Transfira para Borrifador</div>
-                        <div class="step-desc">Use um borrifador limpo para aplicação. Teste em uma área pequena antes
-                            de usar em trabalhos importantes.</div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Tips -->
-            <div class="tips-box">
-                <div class="tips-header">
-                    <span class="tips-icon">⚡</span>
-                    <span class="tips-title">Dicas dos Profissionais</span>
-                </div>
-                <ul class="tips-list">
-                    <li>Use sempre água em temperatura ambiente para melhor aderência</li>
-                    <li>O segredo está na quantidade mínima de detergente - comece com menos</li>
-                    <li>Guarde em local fresco e ao abrigo da luz por até 30 dias</li>
-                    <li>Para películas mais grossas, reduza ainda mais o detergente</li>
-                    <li>Limpe bem o vidro antes da aplicação para melhor resultado</li>
-                </ul>
+            <div class="app-tab" onclick="showRecipe('ppf')">
+                <span class="tab-icon">🛡️</span>
+                PPF
             </div>
         </div>
 
-        <!-- Economy Box -->
-        <div class="economy-box">
-            <div class="economy-title">💰 Sua Economia por Litro</div>
-            <div class="economy-value">R$ 48,00+</div>
-            <div class="economy-compare">Comparado com géis prontos do mercado</div>
+        <!-- INSULFILM Recipe -->
+        <div class="recipe-content active" id="recipe-insulfilm">
+            <div class="recipe-card">
+                <div class="recipe-header">
+                    <div class="recipe-icon">🧪</div>
+                    <div>
+                        <div class="recipe-title">Gel para Insulfilm</div>
+                        <div class="recipe-badge">⭐ Receita para 1 Litro</div>
+                    </div>
+                </div>
+
+                <div class="ingredients">
+                    <div class="section-title">📦 Ingredientes</div>
+                    <div class="ingredient-item">
+                        <div class="ingredient-qty">500 ml</div>
+                        <div class="ingredient-name">Gel Condutor Clínico</div>
+                    </div>
+                    <div class="ingredient-item">
+                        <div class="ingredient-qty">500 ml</div>
+                        <div class="ingredient-name">Água Mineral</div>
+                    </div>
+                    <div class="ingredient-item">
+                        <div class="ingredient-qty">3 ml</div>
+                        <div class="ingredient-name">Johnson's Baby (shampoo)</div>
+                    </div>
+                </div>
+
+                <div class="section-title">📝 Modo de Preparo</div>
+                <p style="font-size: 13px; color: #a0aec0; line-height: 1.7;">
+                    Misture os <strong style="color: #fff;">500 ml de Gel Condutor</strong> com os <strong
+                        style="color: #fff;">500 ml de água mineral</strong> em um recipiente. Adicione os <strong
+                        style="color: #fff;">3 ml de Johnson's</strong> e misture bem até ficar homogêneo. Transfira
+                    para seu borrifador.
+                </p>
+            </div>
+        </div>
+
+        <!-- PPF Recipe -->
+        <div class="recipe-content" id="recipe-ppf">
+            <div class="recipe-card">
+                <div class="recipe-header">
+                    <div class="recipe-icon">🛡️</div>
+                    <div>
+                        <div class="recipe-title">Gel para PPF</div>
+                        <div class="recipe-badge">⭐ Receita para 1 Litro</div>
+                    </div>
+                </div>
+
+                <div class="ingredients">
+                    <div class="section-title">📦 Ingredientes</div>
+                    <div class="ingredient-item">
+                        <div class="ingredient-qty">500 ml</div>
+                        <div class="ingredient-name">Água Mineral</div>
+                    </div>
+                    <div class="ingredient-item">
+                        <div class="ingredient-qty">500 ml</div>
+                        <div class="ingredient-name">Gel Condutor Clínico</div>
+                    </div>
+                    <div class="ingredient-item">
+                        <div class="ingredient-qty">3 ml</div>
+                        <div class="ingredient-name">Johnson's Baby (shampoo)</div>
+                    </div>
+                    <div class="ingredient-item">
+                        <div class="ingredient-qty">10 ml</div>
+                        <div class="ingredient-name">Álcool Isopropílico</div>
+                    </div>
+                </div>
+
+                <div class="section-title">📝 Modo de Preparo</div>
+                <p style="font-size: 13px; color: #a0aec0; line-height: 1.7;">
+                    Misture os <strong style="color: #fff;">500 ml de água</strong> com os <strong
+                        style="color: #fff;">500 ml de Gel Condutor</strong>. Adicione os <strong style="color: #fff;">3
+                        ml de Johnson's</strong> e os <strong style="color: #fff;">10 ml de Álcool
+                        Isopropílico</strong>. Misture bem e transfira para seu borrifador.
+                </p>
+            </div>
+        </div>
+
+        <!-- Warning Box -->
+        <div class="warning-box">
+            <div class="warning-header">
+                <span class="warning-icon">⚠️</span>
+                <span class="warning-title">Importante!</span>
+            </div>
+            <div class="warning-text">
+                O gel <strong>não faz milagre!</strong> Ele ajuda a <strong>deslizar melhor a contaminação</strong> para
+                fora durante a aplicação, repelindo sujeiras e diminuindo ou até zerando marcas de contaminação.
+                <br><br>
+                Porém, <strong>uma boa aplicação não abre mão de uma limpeza impecável!</strong> Siga o mesmo padrão da
+                aplicação tradicional: limpe muito bem o vidro antes de aplicar.
+            </div>
+        </div>
+
+        <!-- Tips Box -->
+        <div class="tips-box">
+            <div class="tips-header">
+                <span class="tips-icon">💡</span>
+                <span class="tips-title">Dicas de Ouro</span>
+            </div>
+            <ul class="tips-list">
+                <li>Use água mineral para evitar impurezas da água da torneira</li>
+                <li>O Gel Condutor é encontrado em lojas de equipamentos médicos</li>
+                <li>Guarde em local fresco e ao abrigo da luz</li>
+                <li>Agite bem antes de cada uso</li>
+                <li>Teste em uma área pequena antes de aplicar em todo o projeto</li>
+            </ul>
         </div>
 
         <!-- Footer -->
         <div class="footer">
-            <p>Obrigado por confiar em nosso produto!</p>
-            <p style="margin-top: 10px;">Dúvidas? <a href="#">Entre em contato</a></p>
-            <p style="margin-top: 20px;">© 2024 - Todos os direitos reservados</p>
+            <p>Obrigado por confiar no nosso conteúdo!</p>
+            <p style="margin-top: 15px;">© 2024 - Todos os direitos reservados</p>
         </div>
     </div>
 
     <script>
+        // Tab switching
+        function showRecipe(type) {
+            // Remove active from all tabs
+            document.querySelectorAll('.app-tab').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.recipe-content').forEach(content => content.classList.remove('active'));
+
+            // Add active to selected
+            if (type === 'insulfilm') {
+                document.querySelectorAll('.app-tab')[0].classList.add('active');
+                document.getElementById('recipe-insulfilm').classList.add('active');
+            } else {
+                document.querySelectorAll('.app-tab')[1].classList.add('active');
+                document.getElementById('recipe-ppf').classList.add('active');
+            }
+        }
+
         // Confetti animation on page load
         function createConfetti() {
             const confettiContainer = document.getElementById('confetti');
@@ -454,7 +540,6 @@
                 confettiContainer.appendChild(piece);
             }
 
-            // Remove confetti after animation
             setTimeout(() => {
                 confettiContainer.innerHTML = '';
             }, 5000);
