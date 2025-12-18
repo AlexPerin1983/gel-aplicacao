@@ -64,7 +64,6 @@
             flex-direction: column;
         }
 
-        /* Header Badge */
         .secret-badge {
             background: linear-gradient(135deg, #ff6b35, #f7931e);
             padding: 10px 20px;
@@ -94,7 +93,6 @@
             gap: 8px;
         }
 
-        /* Hero Image */
         .hero-image {
             width: 100%;
             position: relative;
@@ -116,7 +114,6 @@
             background: linear-gradient(to top, #0a1628 0%, transparent 100%);
         }
 
-        /* Quick Buy Section */
         .quick-buy {
             padding: 0 20px;
             margin-top: -30px;
@@ -124,7 +121,6 @@
             z-index: 10;
         }
 
-        /* Content Section */
         .content {
             padding: 20px;
             flex: 1;
@@ -153,7 +149,6 @@
             line-height: 1.6;
         }
 
-        /* Benefits */
         .benefits {
             background: rgba(255, 255, 255, 0.05);
             border-radius: 16px;
@@ -195,7 +190,6 @@
             color: #00d4aa;
         }
 
-        /* Price Section */
         .price-section {
             background: linear-gradient(135deg, rgba(0, 212, 170, 0.1), rgba(0, 184, 148, 0.05));
             border: 2px solid #00d4aa;
@@ -265,7 +259,6 @@
             color: #a0aec0;
         }
 
-        /* CTA Button */
         .cta-button {
             display: block;
             width: 100%;
@@ -322,7 +315,6 @@
             letter-spacing: 0;
         }
 
-        /* Guarantee */
         .guarantee {
             display: flex;
             align-items: center;
@@ -348,7 +340,6 @@
             display: block;
         }
 
-        /* Footer */
         .footer {
             padding: 20px;
             text-align: center;
@@ -356,7 +347,6 @@
             color: #4a5568;
         }
 
-        /* Secret Lock Animation */
         .lock-icon {
             display: inline-block;
             animation: shake 0.5s infinite;
@@ -378,39 +368,31 @@
 
 <body>
     <div class="container">
-        <!-- Secret Badge -->
         <div class="secret-badge">
-            <span>
-                <span class="lock-icon">🔒</span>
-                Segredo Revelado - Acesso Limitado
-            </span>
+            <span><span class="lock-icon">🔒</span> Segredo Revelado - Acesso Limitado</span>
         </div>
 
-        <!-- Hero Image -->
         <div class="hero-image">
             <img src="produto.jpg" alt="O Segredo dos Aplicadores - Gel de Aplicação">
             <div class="hero-overlay"></div>
         </div>
 
-        <!-- Quick Buy Button (abaixo da imagem) -->
         <div class="quick-buy">
             <a href="#" class="cta-button" id="cta-quick" onclick="fbq('track', 'InitiateCheckout');">
                 🔓 Comprar Agora - R$ 19,00
             </a>
         </div>
 
-        <!-- Content -->
         <div class="content">
             <h1 class="title">
                 Descubra a <span class="highlight">Receita Secreta</span> do Gel que os Melhores Aplicadores Usam
             </h1>
 
             <p class="subtitle">
-                Chega de gastar fortunas com gel! Aprenda a fazer seu próprio gel profissional em casa e <strong
-                    style="color: #00d4aa;">economize até 95% do valor</strong>.
+                Chega de gastar fortunas com gel! Aprenda a fazer seu próprio gel profissional em casa e
+                <strong style="color: #00d4aa;">economize até 95% do valor</strong>.
             </p>
 
-            <!-- Benefits -->
             <div class="benefits">
                 <div class="benefit-item">
                     <div class="benefit-icon">💰</div>
@@ -430,7 +412,6 @@
                 </div>
             </div>
 
-            <!-- Price Section -->
             <div class="price-section">
                 <div class="promo-tag">🔥 Promoção por Tempo Limitado</div>
                 <div class="old-price">De R$ 99,00</div>
@@ -438,13 +419,11 @@
                 <div class="price-note">Acesso imediato após o pagamento</div>
             </div>
 
-            <!-- CTA Button -->
             <a href="#" id="cta-button" class="cta-button" onclick="fbq('track', 'InitiateCheckout');">
                 🔓 Quero a Receita Secreta!
                 <span class="cta-sub">Pagamento 100% Seguro</span>
             </a>
 
-            <!-- Guarantee -->
             <div class="guarantee">
                 <div class="guarantee-icon">🛡️</div>
                 <div class="guarantee-text">
@@ -454,15 +433,12 @@
             </div>
         </div>
 
-        <!-- Footer -->
-        <div class="footer">
-            © 2024 - Todos os direitos reservados
-        </div>
+        <div class="footer">© 2024 - Todos os direitos reservados</div>
     </div>
 
     <script>
         // Link de pagamento AbacatePay
-        const PAYMENT_LINK = 'https://www.abacatepay.com/pay/bill_5drtMTjr4LrKPW1WMzUAdHYt';
+        const PAYMENT_LINK = 'https://www.abacatepay.com/pay/bill_2zZdZsDe2jLxMGdqfwb6aQZd';
 
         document.getElementById('cta-button').href = PAYMENT_LINK;
         document.getElementById('cta-quick').href = PAYMENT_LINK;
