@@ -200,6 +200,84 @@
             color: #00d4aa;
         }
 
+        /* Seção de Bônus */
+        .bonus-section {
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.15), rgba(247, 147, 30, 0.1));
+            border: 2px dashed #ff6b35;
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 25px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bonus-badge {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: white;
+            font-size: 10px;
+            font-weight: 800;
+            padding: 8px 15px;
+            border-radius: 0 18px 0 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .bonus-title {
+            font-size: 16px;
+            font-weight: 800;
+            color: #ff6b35;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .bonus-content {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .bonus-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            flex-shrink: 0;
+            box-shadow: 0 5px 20px rgba(255, 107, 53, 0.3);
+        }
+
+        .bonus-text h4 {
+            font-size: 14px;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: #fff;
+        }
+
+        .bonus-text p {
+            font-size: 12px;
+            color: #a0aec0;
+            line-height: 1.4;
+        }
+
+        .bonus-value {
+            display: inline-block;
+            background: rgba(255, 107, 53, 0.2);
+            color: #ff6b35;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 20px;
+            margin-top: 8px;
+        }
+
         .price-section {
             background: linear-gradient(135deg, rgba(0, 212, 170, 0.1), rgba(0, 184, 148, 0.05));
             border: 2px solid #00d4aa;
@@ -373,6 +451,191 @@
                 transform: rotate(3deg);
             }
         }
+
+        /* Exit Intent Popup */
+        .exit-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(5px);
+            z-index: 9999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .exit-overlay.show {
+            display: flex;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .exit-popup {
+            background: linear-gradient(135deg, #1a2d4a 0%, #0f1f35 100%);
+            border: 2px solid #ff6b35;
+            border-radius: 24px;
+            padding: 30px 25px;
+            max-width: 380px;
+            width: 100%;
+            text-align: center;
+            position: relative;
+            animation: popIn 0.4s ease;
+            box-shadow: 0 20px 60px rgba(255, 107, 53, 0.3);
+        }
+
+        @keyframes popIn {
+            from {
+                transform: scale(0.8) translateY(20px);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1) translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .exit-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            width: 30px;
+            height: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            border: none;
+            border-radius: 50%;
+            color: #a0aec0;
+            font-size: 18px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .exit-close:hover {
+            background: rgba(255, 255, 255, 0.2);
+            color: #fff;
+        }
+
+        .exit-gift {
+            font-size: 60px;
+            margin-bottom: 15px;
+            animation: bounce 1s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        .exit-title {
+            font-size: 22px;
+            font-weight: 900;
+            color: #fff;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        .exit-title span {
+            color: #ff6b35;
+        }
+
+        .exit-subtitle {
+            font-size: 14px;
+            color: #a0aec0;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .exit-guide-preview {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 107, 53, 0.3);
+        }
+
+        .exit-guide-preview h4 {
+            font-size: 14px;
+            font-weight: 700;
+            color: #ff6b35;
+            margin-bottom: 8px;
+        }
+
+        .exit-guide-preview p {
+            font-size: 12px;
+            color: #a0aec0;
+            line-height: 1.5;
+        }
+
+        .exit-download-btn {
+            display: block;
+            width: 100%;
+            padding: 18px 25px;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            border: none;
+            border-radius: 14px;
+            color: white;
+            font-size: 16px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.4);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .exit-download-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            animation: buttonShine 2s infinite;
+        }
+
+        .exit-download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(255, 107, 53, 0.5);
+        }
+
+        .exit-no-thanks {
+            margin-top: 15px;
+            font-size: 12px;
+            color: #4a5568;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+
+        .exit-no-thanks:hover {
+            color: #a0aec0;
+        }
     </style>
 </head>
 
@@ -422,6 +685,23 @@
                 </div>
             </div>
 
+            <!-- Seção de Bônus -->
+            <div class="bonus-section">
+                <div class="bonus-badge">🎁 BÔNUS</div>
+                <div class="bonus-title">
+                    <span>📚</span> INCLUSO NA COMPRA
+                </div>
+                <div class="bonus-content">
+                    <div class="bonus-icon">📖</div>
+                    <div class="bonus-text">
+                        <h4>Anatomia da Aplicação Perfeita</h4>
+                        <p>Compilado exclusivo com técnicas dos melhores profissionais de Window Film e PPF do mercado.
+                        </p>
+                        <span class="bonus-value">Valor: R$ 47,00 → GRÁTIS</span>
+                    </div>
+                </div>
+            </div>
+
             <div class="price-section">
                 <div class="promo-tag">🔥 Promoção por Tempo Limitado</div>
                 <div class="old-price">De R$ 99,00</div>
@@ -446,12 +726,199 @@
         <div class="footer">© 2024 - Todos os direitos reservados</div>
     </div>
 
+    <!-- Exit Intent Popup -->
+    <div class="exit-overlay" id="exitPopup">
+        <div class="exit-popup">
+            <button class="exit-close" onclick="closeExitPopup()">✕</button>
+            <div class="exit-gift">🎁</div>
+            <h2 class="exit-title">ESPERA! <span>Leva esse presente</span> antes de sair!</h2>
+            <p class="exit-subtitle">
+                Preparamos um material exclusivo para você, totalmente grátis!
+            </p>
+            <div class="exit-guide-preview">
+                <h4>📖 Anatomia da Aplicação Perfeita</h4>
+                <p>Um compilado com técnicas e segredos dos melhores profissionais de Window Film e PPF do mercado.
+                    Conhecimento que vai elevar o nível das suas aplicações!</p>
+            </div>
+            <a href="anatomia-aplicacao-perfeita.pdf" download class="exit-download-btn" onclick="trackDownload()">
+                📥 Baixar Guia Grátis
+            </a>
+            <p class="exit-no-thanks" onclick="closeExitPopup()">Não, obrigado. Prefiro sair.</p>
+        </div>
+    </div>
+
     <script>
         // Link de pagamento AbacatePay
         const PAYMENT_LINK = 'https://www.abacatepay.com/pay/bill_2zZdZsDe2jLxMGdqfwb6aQZd';
 
         document.getElementById('cta-button').href = PAYMENT_LINK;
         document.getElementById('cta-quick').href = PAYMENT_LINK;
+
+        // ========== EXIT INTENT - OTIMIZADO PARA MOBILE ==========
+        let exitPopupShown = false;
+        let hasClickedCTA = false;
+        let pageLoadTime = Date.now();
+        let userEngaged = false;
+        let inactivityTimer = null;
+
+        // Verificar se já mostrou popup antes (sessão)
+        if (sessionStorage.getItem('exitPopupShown')) {
+            exitPopupShown = true;
+        }
+
+        // Marcar quando clicar no CTA (não mostrar popup se já está comprando)
+        document.querySelectorAll('.cta-button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                hasClickedCTA = true;
+                clearTimeout(inactivityTimer);
+            });
+        });
+
+        // Detectar se usuário está engajado
+        ['scroll', 'touchstart', 'click'].forEach(event => {
+            document.addEventListener(event, () => {
+                userEngaged = true;
+                resetInactivityTimer();
+            }, { passive: true });
+        });
+
+        // ========== ESTRATÉGIAS DE EXIT INTENT ==========
+
+        // 1. Desktop: mouse sai pela parte de cima
+        document.addEventListener('mouseout', function (e) {
+            if (e.clientY < 10 && !exitPopupShown && !hasClickedCTA && userEngaged) {
+                showExitPopup('mouseout');
+            }
+        });
+
+        // 2. Mobile: Usuário volta ao topo da página rapidamente
+        let lastScrollTop = 0;
+        let scrollUpVelocity = 0;
+        let lastScrollTime = Date.now();
+
+        window.addEventListener('scroll', function () {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            let now = Date.now();
+            let timeDiff = now - lastScrollTime;
+
+            if (timeDiff > 0) {
+                scrollUpVelocity = (lastScrollTop - scrollTop) / timeDiff;
+            }
+
+            // Se está no topo e scrollou rápido para cima
+            if (scrollTop < 50 && scrollUpVelocity > 0.5 && !exitPopupShown && !hasClickedCTA && userEngaged) {
+                setTimeout(() => {
+                    if (window.pageYOffset < 50 && !exitPopupShown && !hasClickedCTA) {
+                        showExitPopup('scroll_top');
+                    }
+                }, 500);
+            }
+
+            lastScrollTop = scrollTop;
+            lastScrollTime = now;
+        }, { passive: true });
+
+        // 3. Mobile: Detectar quando troca de aba/app ou minimiza
+        document.addEventListener('visibilitychange', function () {
+            if (document.hidden && !exitPopupShown && !hasClickedCTA && userEngaged) {
+                sessionStorage.setItem('showPopupOnReturn', 'true');
+            }
+
+            if (!document.hidden && sessionStorage.getItem('showPopupOnReturn') === 'true') {
+                sessionStorage.removeItem('showPopupOnReturn');
+                setTimeout(() => {
+                    if (!exitPopupShown && !hasClickedCTA) {
+                        showExitPopup('visibility_return');
+                    }
+                }, 1000);
+            }
+        });
+
+        // 4. Mobile: Detectar botão voltar do navegador
+        history.pushState(null, null, location.href);
+        window.addEventListener('popstate', function (e) {
+            if (!exitPopupShown && !hasClickedCTA && userEngaged) {
+                history.pushState(null, null, location.href);
+                showExitPopup('back_button');
+            }
+        });
+
+        // 5. Timer de inatividade (30 segundos sem interação)
+        function resetInactivityTimer() {
+            clearTimeout(inactivityTimer);
+            if (!exitPopupShown && !hasClickedCTA && userEngaged) {
+                inactivityTimer = setTimeout(() => {
+                    if (Date.now() - pageLoadTime > 20000) {
+                        showExitPopup('inactivity');
+                    }
+                }, 30000);
+            }
+        }
+
+        // 6. Timer máximo: após 60 segundos se engajou mas não comprou
+        setTimeout(() => {
+            if (!exitPopupShown && !hasClickedCTA && userEngaged) {
+                showExitPopup('timer_60s');
+            }
+        }, 60000);
+
+        // ========== FUNÇÕES ==========
+
+        function showExitPopup(trigger) {
+            if (exitPopupShown) return;
+
+            exitPopupShown = true;
+            sessionStorage.setItem('exitPopupShown', 'true');
+            clearTimeout(inactivityTimer);
+
+            document.getElementById('exitPopup').classList.add('show');
+            document.body.style.overflow = 'hidden';
+
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Lead', {
+                    content_name: 'Exit Intent - Guia Gratuito',
+                    content_category: 'Lead Magnet',
+                    trigger_source: trigger
+                });
+            }
+
+            console.log('Exit popup triggered by:', trigger);
+        }
+
+        function closeExitPopup() {
+            document.getElementById('exitPopup').classList.remove('show');
+            document.body.style.overflow = '';
+        }
+
+        function trackDownload() {
+            if (typeof fbq !== 'undefined') {
+                fbq('track', 'Lead', {
+                    content_name: 'Download Guia Contaminacao',
+                    content_category: 'Lead Magnet Download'
+                });
+            }
+
+            // Após download, perguntar se quer comprar
+            setTimeout(() => {
+                if (confirm('Gostou do conteúdo? Quer aprender a receita secreta do Gel de Aplicação por apenas R$ 19?')) {
+                    window.location.href = PAYMENT_LINK;
+                }
+            }, 3000);
+        }
+
+        // Fechar popup clicando fora
+        document.getElementById('exitPopup').addEventListener('click', function (e) {
+            if (e.target === this) {
+                closeExitPopup();
+            }
+        });
+
+        // Tecla ESC fecha popup
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape') {
+                closeExitPopup();
+            }
+        });
     </script>
 </body>
 

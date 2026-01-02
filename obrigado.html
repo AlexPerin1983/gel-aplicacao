@@ -347,6 +347,73 @@
             font-weight: bold;
         }
 
+        /* Seção de Bônus */
+        .bonus-section {
+            background: linear-gradient(135deg, rgba(255, 107, 53, 0.15), rgba(247, 147, 30, 0.1));
+            border: 2px solid #ff6b35;
+            border-radius: 20px;
+            padding: 25px;
+            margin: 25px 0;
+            position: relative;
+            text-align: center;
+        }
+
+        .bonus-badge {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: white;
+            font-size: 11px;
+            font-weight: 800;
+            padding: 6px 20px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .bonus-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .bonus-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+
+        .bonus-description {
+            font-size: 13px;
+            color: #a0aec0;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .bonus-download-btn {
+            display: inline-block;
+            padding: 16px 35px;
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            border: none;
+            border-radius: 14px;
+            color: white;
+            font-size: 15px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            cursor: pointer;
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(255, 107, 53, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .bonus-download-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(255, 107, 53, 0.5);
+        }
+
         .footer {
             text-align: center;
             padding: 25px 0;
@@ -514,6 +581,19 @@
                 <li>Agite bem antes de cada uso</li>
                 <li>Teste em uma área pequena antes de aplicar em todo o projeto</li>
             </ul>
+        </div>
+
+        <!-- Seção de Bônus Download -->
+        <div class="bonus-section">
+            <div class="bonus-badge">🎁 SEU BÔNUS</div>
+            <div class="bonus-icon">📖</div>
+            <div class="bonus-title">Anatomia da Aplicação Perfeita</div>
+            <div class="bonus-description">
+                Compilado exclusivo com técnicas e segredos dos melhores profissionais de Window Film e PPF do mercado!
+            </div>
+            <a href="anatomia-aplicacao-perfeita.pdf" download class="bonus-download-btn">
+                📥 Baixar Guia Grátis
+            </a>
         </div>
 
         <div class="footer">
